@@ -204,12 +204,12 @@ export default function Navbar() {
 
           {/* Desktop CTA */}
           <div className="nav-actions">
-            <Link href="/login" className="btn-login">
+           <a href="#contact" className="btn-login">
               Login karein
-            </Link>
-            <Link href="/register" className="btn-register">
+            </a>
+            <a href="#contact" className="btn-register">
               Shuru karein →
-            </Link>
+            </a>
           </div>
 
           {/* Hamburger */}
@@ -237,12 +237,12 @@ export default function Navbar() {
             </a>
           ))}
           <div className="mobile-actions">
-            <Link href="/login" className="btn-login" onClick={() => setIsOpen(false)}>
+            <a href="#contact" className="btn-login" onClick={() => setIsOpen(false)}>
               Login karein
-            </Link>
-            <Link href="/register" className="btn-register" onClick={() => setIsOpen(false)}>
+            </a>
+            <a href="#contact" className="btn-register" onClick={() => setIsOpen(false)}>
               Shuru karein →
-            </Link>
+            </a>
           </div>
         </nav>
       </header>
